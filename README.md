@@ -25,6 +25,6 @@ Repositorio da pratica 9 de PGPI
 |Rama | Integrante |
 |---|---|
 |Tarea2|Miembro B|
-|Tarea1_MiembroE|Miembro E|
-|Tarea1_MiembroF|Miembro F|
+|Tarea2_MiembroE|Miembro E|
+|Tarea2_MiembroF|Miembro F|
 
