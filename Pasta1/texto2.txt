@@ -1,3 +1,4 @@
 Edit 2 Membro C
 Bla bla bla: Miembro 2 mas cosas
 added Linux support
+Fix for jira : Miembro C
