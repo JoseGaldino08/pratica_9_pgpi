@@ -6,13 +6,25 @@ Repositorio da pratica 9 de PGPI
 
 |Integrante | Responsabilidad |
 |---|---|
-|Miembro A| Responsable por N|
-|Miembro B| Responsable por N|
-|Miembro C| Responsable por N|
-|Miembro D| Responsable por N|
+|Miembro A| Responsable por Tarea 1|
+|Miembro B| Responsable por Tarea 2|
+
 
 ## 2. Estrutura de las Ramas
 
-TODO
+### Tarea 1: Implementación de la funcionalidad 1 
 
+|Rama | Integrante |
+|---|---|
+|Tarea1|Miembro A|
+|Tarea1_MiembroC|Miembro C|
+|Tarea1_MiembroD|Miembro D|
+
+### Tarea 2: Implementación de la funcionalidad 2
+
+|Rama | Integrante |
+|---|---|
+|Tarea2|Miembro B|
+|Tarea1_MiembroE|Miembro E|
+|Tarea1_MiembroF|Miembro F|
 
